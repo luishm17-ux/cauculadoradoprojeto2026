@@ -1,0 +1,1 @@
+# cauculadoradoprojeto2026
